@@ -1,3 +1,5 @@
+![DARET — Together, we go further](docs/daret-header.png)
+
 # DARET · دارت
 
 DARET is an Android demonstration app for the Moroccan *daret*, a rotating
