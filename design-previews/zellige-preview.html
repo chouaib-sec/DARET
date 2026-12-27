@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>DARET · Zellige</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#161714;color:#f5f2e8;font-family:Segoe UI,Arial,sans-serif}
+.gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;padding:24px 22px;width:1600px}
+.caption{color:#f5c447;font-size:15px;font-weight:600;margin:0 0 9px 5px}
+.phone{height:690px;border:1px solid #69542b;border-radius:30px;background:#090a09;position:relative;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 30px #0005}
+.phone:before,.phone:after,.panel:after{content:"";position:absolute;pointer-events:none;background:url('../app/src/main/res/drawable-nodpi/zellige_reference.png') 0 0/270px auto;mix-blend-mode:screen}
+.phone:before{right:0;top:0;width:190px;height:175px;opacity:.28;mask-image:radial-gradient(ellipse at top right,#000,transparent 72%)}
+.phone:after{right:0;bottom:0;width:265px;height:270px;opacity:.4;mask-image:radial-gradient(ellipse at bottom right,#000,transparent 74%)}
+.status,.content,.nav,.home{position:relative;z-index:1}.status{height:34px;flex:none;padding:8px 22px;display:flex;justify-content:space-between;font-size:12px;font-weight:600}
+.content{padding:12px 17px;flex:1;overflow:hidden}.toolbar{display:flex;align-items:center;justify-content:space-between;height:36px;margin-bottom:18px;font-size:14px;font-weight:600}
+.back,.sealbox{width:34px;height:34px;border:1px solid #584622;border-radius:10px;display:grid;place-items:center;color:#f5c447;background:#171713}
+.logo{width:36px;height:36px;flex:none;color:#f5c447}.brand,.row,.between{display:flex;align-items:center;gap:10px}.between{justify-content:space-between}
+.brand{font-size:18px;font-weight:700;line-height:1.1;margin-bottom:20px}.ar{color:#f5c447;font-size:16px;font-weight:500}
+h1{font-size:25px;letter-spacing:-.8px;line-height:1.16;margin:0 0 5px;font-weight:650}p{margin:0;color:#aaa69b;font-size:13px;line-height:1.4}
+.panel{border:1px solid #65512a;background:linear-gradient(130deg,#242017,#111310);border-radius:17px;padding:14px;position:relative;overflow:hidden;margin-top:13px}
+.panel:after{right:0;top:0;width:125px;height:125px;opacity:.46;mask-image:radial-gradient(ellipse at top right,#000,transparent 76%);background-size:230px auto}
+.panel>*{position:relative;z-index:1}.kicker{font-size:10px;font-weight:700;letter-spacing:1px;color:#f5c447}.amount{font-size:29px;font-weight:700;color:#f5c447;margin:7px 0;letter-spacing:-1px}
+.panel:after{display:none}
+.muted{color:#aaa69b;font-size:11px}.small{font-size:13px;font-weight:650}.pill{color:#83d498;background:#1b3323;border-radius:14px;padding:4px 8px;font-size:10px;white-space:nowrap}.wait{color:#f5c447;background:#392e17}
+.track{height:6px;background:#34332e;border-radius:8px;margin:8px 0 2px;overflow:hidden}.track i{display:block;height:100%;width:40%;border-radius:8px;background:#f5c447}
+.meta{margin-top:12px;font-size:11px;color:#aaa69b}.gold{color:#f5c447}.section{font-size:16px;font-weight:650;margin:19px 0 8px}
+.plain{background:#141513;border:1px solid #514326;border-radius:15px;padding:11px;margin-top:9px}
+.statrow{display:flex;gap:12px;align-items:center;margin:13px 0 0}.stat{flex:1;display:flex;align-items:center;gap:7px}.stat+.stat{border-left:1px solid #39352a;padding-left:10px}
+.ico{width:19px;height:19px;stroke:#f5c447;stroke-width:1.7;fill:none;stroke-linejoin:round;stroke-linecap:round;flex:none}
+.btn{height:42px;border-radius:12px;background:linear-gradient(#f9cf56,#e8ad25);color:#10100c;font-weight:700;font-size:13px;display:flex;justify-content:center;align-items:center;gap:8px;margin-top:11px}
+.secondary{background:#171814;color:#f5c447;border:1px solid #514326}.fieldlabel{font-size:12px;font-weight:600;margin:16px 0 6px}.field{height:40px;background:#171814;border:1px solid #514326;border-radius:11px;display:flex;align-items:center;gap:9px;padding:0 11px;color:#bdb9ad;font-size:12px}
+.nav{height:54px;margin:0 12px 4px;border:1px solid #514326;border-radius:19px;background:#151613;display:flex;align-items:center;justify-content:space-around}
+.nav div{display:grid;justify-items:center;gap:2px;color:#aaa69b;font-size:10px}.nav .on{color:#f5c447}.nav .ico{width:20px;height:20px;stroke:currentColor}.home{height:15px;display:grid;place-items:center;flex:none}.home i{height:3px;width:92px;background:#d7d5cb;border-radius:4px}
+.hero{display:grid;place-items:center;margin:28px auto 17px;width:90px;height:90px;border-radius:50%;background:radial-gradient(#3a2c12,#090a09 70%)}.hero .logo{width:70px;height:70px}.center{text-align:center}.member{display:flex;align-items:center;gap:9px}.avatar{width:31px;height:31px;border-radius:50%;display:grid;place-items:center;border:1px solid #80642c;color:#f5c447;font-size:11px}
+</style></head><body><main class="gallery" id="gallery"></main>
+<script>
+const paths={
+ home:'M3 10 L12 3 L21 10 V21 H15 V15 H9 V21 H3 Z',
+ groups:'M8 11 a3 3 0 1 0 0 -6 a3 3 0 1 0 0 6 M2 20 v-2 q0 -5 6 -5 q6 0 6 5 v2 M16 5 q5 0 5 4 q0 3 -3 4 M17 14 q5 1 5 6',
+ user:'M12 11 a4 4 0 1 0 0 -8 a4 4 0 1 0 0 8 M4 21 q0 -7 8 -7 q8 0 8 7',
+ wallet:'M3 7 H20 V20 H3 Z M3 7 V4 H18 V7 M20 12 H15 V16 H20',
+ calendar:'M3 6 H21 V21 H3 Z M7 3 V9 M17 3 V9 M3 11 H21',
+ link:'M9 15 l6 -6 M8 16 l-2 2 q-5 0 -4 -5 l5 -5 q3 -3 6 0 M16 8 l2 -2 q5 0 4 5 l-5 5 q-3 3 -6 0',
+ qr:'M3 3 H10 V10 H3 Z M14 3 H21 V10 H14 Z M3 14 H10 V21 H3 Z M14 14 H18 V18 H14 Z M19 19 H22 V22 H19'
+};
+const ico=n=>'<svg class="ico" viewBox="0 0 24 24"><path d="'+paths[n]+'"/></svg>';
+function star(r,s){return Array.from({length:16},(_,i)=>{let a=i*Math.PI/8-Math.PI/2,v=i%2?s:r;return (50+v*Math.cos(a))+','+(50+v*Math.sin(a))}).join(' ')}
+const logo='<img class="logo" alt="" src="../app/src/main/res/drawable-nodpi/ic_daret.png">';
+const bar=t=>'<div class="toolbar"><span class="back">‹</span>'+t+'<span style="width:34px"></span></div>';
+const nav=i=>'<div class="nav">'+['Accueil','Groupes','Profil'].map((n,j)=>'<div class="'+(i===j?'on':'')+'">'+ico(['home','groups','user'][j])+n+'</div>').join('')+'</div>';
+const prog='<div class="between meta"><span>Progression du cycle</span><span class="gold">Tour 2/5</span></div><div class="track"><i></i></div>';
+const group=(name,amount,count,active)=>'<div class="panel"><div class="row">'+logo+'<div style="flex:1"><div class="small">'+name+'</div><span class="pill '+(active?'':'wait')+'">'+(active?'Actif':'En attente')+'</span></div><span class="gold">›</span></div><div class="statrow"><div class="stat">'+ico('groups')+'<div class="muted">Membres<br><b style="color:#eee">'+count+'</b></div></div><div class="stat">'+ico('wallet')+'<div class="muted">Contribution<br><b style="color:#eee">'+amount+'</b></div></div></div>'+prog+'</div>';
+const btn=(t,secondary=false,icon='')=>'<div class="btn '+(secondary?'secondary':'')+'">'+(icon?ico(icon):'')+t+'</div>';
+const field=(l,v,i)=>'<div class="fieldlabel">'+l+'</div><div class="field">'+ico(i)+v+'</div>';
+const pages=[
+ '<div class="brand">'+logo+'<div>DARET<div class="ar">دارت</div></div></div><h1>Salam, Yasmine.</h1><p>Voici votre aperçu du jour.</p><div class="panel"><div class="kicker">ÉPARGNE TOTALE</div><div class="amount">1 000 MAD</div><p>Total des contributions</p>'+prog+'</div><div class="section">Rappels</div><div class="plain row">'+ico('calendar')+'<div><div class="small">Contribution à enregistrer</div><div class="muted">Cercle Atlas · Cycle 2</div></div></div><div class="section">Mes groupes</div><div class="plain row">'+logo+'<div><div class="small">Cercle Atlas</div><div class="muted">5 / 5 membres · Mensuel</div></div></div>',
+ '<h1>Mes groupes.</h1><p>Vos cercles d’épargne.</p>'+group('Cercle Atlas','1 000 MAD','5 / 5',true)+group('Daret Fassi','500 MAD','3 / 6',false)+btn('Créer un groupe')+btn('Rejoindre un groupe',true),
+ bar('Détails du groupe')+'<div class="row">'+logo+'<div><h1>Cercle Atlas</h1><p>Créé par Yasmine El Fassi</p><span class="pill">Actif</span></div></div><div class="panel"><div class="kicker">VERSEMENT DU GROUPE</div><div class="amount">5 000 MAD</div><p>1 000 MAD par membre · 5 membres</p></div>'+btn('Inviter par lien',false,'link')+btn('Afficher le QR code',true,'qr')+btn('Contributions',true)+btn('Rotation des versements',true)+'<div class="section">Membres</div><div class="plain member"><span class="avatar">YE</span><div class="small">Yasmine El Fassi</div></div>',
+ bar('Nouveau groupe')+'<h1>Créer un groupe.</h1><p>Définissez les règles du cercle.</p>'+field('Nom du groupe','Ex. Cercle Atlas','groups')+field('Contribution par membre (MAD)','1 000','wallet')+field('Fréquence','Mensuelle','calendar')+field('Nombre de membres','Entre 2 et 20','groups')+field('Date de début','27 décembre 2026','calendar')+btn('Créer le groupe'),
+ bar('Invitation')+'<div class="hero">'+logo+'</div><div class="center"><h1>Rejoindre un groupe.</h1><p>Saisissez le code ou collez<br>le lien d’invitation.</p></div>'+field('Code ou lien d’invitation','Ex. K7M4X9','link')+btn('Rejoindre le groupe')+'<div class="center muted" style="margin-top:14px">ou</div>'+btn('Scanner le QR code',true,'qr')
+];
+document.getElementById('gallery').innerHTML=pages.map((p,i)=>'<div><div class="caption">0'+(i+1)+' · '+['Tableau de bord','Mes groupes','Détails','Créer un groupe','Invitation'][i]+'</div><div class="phone"><div class="status"><span>9:41</span><span>▴ ▰</span></div><div class="content">'+p+'</div>'+([0,1].includes(i)?nav(i):'')+'<div class="home"><i></i></div></div></div>').join('');
+</script></body></html>

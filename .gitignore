@@ -1,0 +1,22 @@
+.gradle/
+.idea/
+local.properties
+**/build/
+*.iml
+tmp/
+device-screenshots/
+*.db
+*.db-shm
+*.db-wal
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
+*.apk
+*.aab
+
+# Keep only the current design preview.
+/design-previews/*
+!/design-previews/zellige-preview.html
+!/design-previews/zellige-preview.png

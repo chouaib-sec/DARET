@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DARET</string>
+    <string name="brand_ar">دارت</string>
+    <string name="hero_label">ÉPARGNE COMMUNAUTAIRE</string>
+    <string name="login_title">Bon retour.</string>
+    <string name="login_subtitle">Connectez-vous à votre espace DARET.</string>
+    <string name="email_label">Adresse e-mail</string>
+    <string name="email_hint">exemple@email.com</string>
+    <string name="password_label">Mot de passe</string>
+    <string name="password_hint">Saisir votre mot de passe</string>
+    <string name="login_button">Se connecter</string>
+    <string name="register_prompt">Pas encore de compte ?</string>
+    <string name="register_link">Créer un compte</string>
+    <string name="show_password">Afficher le mot de passe</string>
+    <string name="hide_password">Masquer le mot de passe</string>
+    <string name="login_preview">La connexion sera disponible avec la base de données.</string>
+    <string name="register_preview">L’écran de création de compte sera ajouté à la prochaine étape.</string>
+    <string name="invalid_email">Saisissez une adresse e-mail valide.</string>
+    <string name="invalid_password">Saisissez votre mot de passe.</string>
+    <string name="biometric_login">Utiliser mon empreinte</string>
+    <string name="biometric_preview">La connexion biométrique sera disponible après la configuration du compte.</string>
+</resources>

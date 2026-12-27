@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView style="@style/Daret.FieldLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Nom du groupe"/>
+    <EditText android:id="@+id/group_name" style="@style/Daret.Input" android:layout_marginTop="7dp" android:hint="Ex. Cercle Atlas" android:inputType="text"/>
+    <TextView style="@style/Daret.FieldLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Contribution par membre (MAD)"/>
+    <EditText android:id="@+id/group_amount" style="@style/Daret.Input" android:layout_marginTop="7dp" android:hint="1 000" android:inputType="numberDecimal"/>
+    <TextView style="@style/Daret.FieldLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Fréquence"/>
+    <Spinner android:id="@+id/group_frequency" android:layout_width="match_parent" android:layout_height="52dp" android:background="@drawable/bg_input" android:paddingStart="12dp"/>
+    <TextView style="@style/Daret.FieldLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Nombre de membres"/>
+    <EditText android:id="@+id/group_capacity" style="@style/Daret.Input" android:layout_marginTop="7dp" android:hint="Entre 2 et 20" android:inputType="number"/>
+    <TextView style="@style/Daret.FieldLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Date de début"/>
+    <Button android:id="@+id/group_date" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="7dp" android:background="@drawable/bg_outline_button" android:textColor="@color/daret_gold" android:textAllCaps="false"/>
+</LinearLayout>

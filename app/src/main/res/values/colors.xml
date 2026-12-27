@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="daret_bg">#090A09</color>
+    <color name="daret_surface">#141513</color>
+    <color name="daret_border">#34352E</color>
+    <color name="daret_gold">#F5C447</color>
+    <color name="daret_border_gold">#614D26</color>
+    <color name="daret_green">#78CD93</color>
+    <color name="daret_track">#34332E</color>
+    <color name="daret_button">#F5C518</color>
+    <color name="daret_text">#F5F2E8</color>
+    <color name="daret_muted">#AAA69B</color>
+</resources>

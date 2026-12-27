@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/daret_bg">
+    <ma.daret.app.ZelligeView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:importantForAccessibility="no"/>
+<ScrollView
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:clipToPadding="false" android:overScrollMode="ifContentScrolls">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingStart="24dp" android:paddingEnd="24dp"
+        android:paddingTop="20dp" android:paddingBottom="24dp" android:focusableInTouchMode="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="184dp"
+            android:gravity="center" android:orientation="vertical">
+            <ImageView android:layout_width="84dp" android:layout_height="84dp"
+                android:src="@drawable/ic_daret" android:importantForAccessibility="no"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/brand_ar" android:textColor="@color/daret_gold" android:textSize="27sp"
+                android:fontFamily="sans-serif-medium"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/app_name" android:textColor="@color/daret_gold" android:textSize="10sp"
+                android:fontFamily="sans-serif-medium" android:letterSpacing="0.32"/>
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:text="@string/login_title" android:textColor="@color/daret_text"
+            android:textSize="32sp" android:fontFamily="sans-serif-medium" android:letterSpacing="-0.035"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:text="@string/login_subtitle" android:textColor="@color/daret_muted"
+            android:textSize="15sp"/>
+        <TextView style="@style/Daret.FieldLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="28dp" android:labelFor="@id/email" android:text="@string/email_label"/>
+        <EditText android:id="@+id/email" style="@style/Daret.Input" android:layout_marginTop="8dp"
+            android:hint="@string/email_hint" android:inputType="textEmailAddress" android:autofillHints="emailAddress"
+            android:imeOptions="actionNext"/>
+        <TextView style="@style/Daret.FieldLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:labelFor="@id/password" android:text="@string/password_label"/>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="8dp">
+            <EditText android:id="@+id/password" style="@style/Daret.Input" android:paddingEnd="56dp"
+                android:hint="@string/password_hint" android:inputType="textPassword"
+                android:autofillHints="password" android:imeOptions="actionDone"/>
+            <ImageButton android:id="@+id/toggle_password" android:layout_width="48dp" android:layout_height="48dp"
+                android:layout_gravity="end|center_vertical" android:layout_marginEnd="4dp"
+                android:background="?android:attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_eye"
+                android:contentDescription="@string/show_password"/>
+        </FrameLayout>
+        <Button android:id="@+id/login_button" android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="26dp" android:background="@drawable/bg_gold_button" android:stateListAnimator="@null"
+            android:text="@string/login_button" android:textColor="@color/daret_bg" android:textSize="16sp"
+            android:fontFamily="sans-serif-medium" android:textAllCaps="false"/>
+        <Button android:id="@+id/biometric_button" android:layout_width="match_parent" android:layout_height="52dp"
+            android:layout_marginTop="10dp" android:background="@drawable/bg_outline_button"
+            android:stateListAnimator="@null" android:drawableStart="@drawable/ic_fingerprint"
+            android:paddingStart="18dp" android:paddingEnd="18dp" android:drawablePadding="10dp"
+            android:text="@string/biometric_login" android:textColor="@color/daret_gold"
+            android:textSize="15sp" android:fontFamily="sans-serif-medium" android:textAllCaps="false"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:gravity="center" android:orientation="horizontal">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/register_prompt" android:textColor="@color/daret_muted" android:textSize="14sp"/>
+            <TextView android:id="@+id/register_link" android:layout_width="wrap_content" android:layout_height="48dp"
+                android:layout_marginStart="6dp" android:gravity="center" android:text="@string/register_link"
+                android:textColor="@color/daret_gold" android:textSize="14sp" android:fontFamily="sans-serif-medium"
+                android:background="?android:attr/selectableItemBackground" android:focusable="true"/>
+        </LinearLayout>
+        <Button android:id="@+id/demo_button" android:layout_width="match_parent" android:layout_height="48dp"
+            android:background="@drawable/bg_outline_button" android:stateListAnimator="@null"
+            android:text="Ouvrir le compte démo" android:textColor="@color/daret_gold" android:textAllCaps="false"/>
+    </LinearLayout>
+</ScrollView>
+</FrameLayout>

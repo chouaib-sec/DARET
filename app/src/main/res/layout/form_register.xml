@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView style="@style/Daret.FieldLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Nom complet"/>
+    <EditText android:id="@+id/reg_name" style="@style/Daret.Input" android:layout_marginTop="7dp" android:hint="Votre nom" android:inputType="textPersonName"/>
+    <TextView style="@style/Daret.FieldLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Adresse e-mail"/>
+    <EditText android:id="@+id/reg_email" style="@style/Daret.Input" android:layout_marginTop="7dp" android:hint="exemple@email.com" android:inputType="textEmailAddress"/>
+    <TextView style="@style/Daret.FieldLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Téléphone facultatif"/>
+    <EditText android:id="@+id/reg_phone" style="@style/Daret.Input" android:layout_marginTop="7dp" android:hint="Votre numéro" android:inputType="phone"/>
+    <TextView style="@style/Daret.FieldLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Mot de passe"/>
+    <EditText android:id="@+id/reg_password" style="@style/Daret.Input" android:layout_marginTop="7dp" android:hint="8 caractères minimum" android:inputType="textPassword"/>
+    <TextView style="@style/Daret.FieldLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Confirmation"/>
+    <EditText android:id="@+id/reg_confirm" style="@style/Daret.Input" android:layout_marginTop="7dp" android:hint="Répéter le mot de passe" android:inputType="textPassword"/>
+</LinearLayout>

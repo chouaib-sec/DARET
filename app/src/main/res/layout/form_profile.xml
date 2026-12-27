@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView style="@style/Daret.FieldLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Nom complet"/>
+    <EditText android:id="@+id/profile_name" style="@style/Daret.Input" android:layout_marginTop="7dp" android:hint="Votre nom" android:inputType="textPersonName"/>
+    <TextView style="@style/Daret.FieldLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Téléphone facultatif"/>
+    <EditText android:id="@+id/profile_phone" style="@style/Daret.Input" android:layout_marginTop="7dp" android:hint="Votre numéro" android:inputType="phone"/>
+</LinearLayout>
