@@ -148,3 +148,9 @@ recorded.
 - Camera, biometric and notification behavior depends on device hardware,
   permissions and Android settings. The QR scanner uses Camera2 and bundled
   ML Kit barcode decoding.
+
+## Project team
+
+- Chouaib Saissi Hassani
+- Ghali Berrada
+- Mohammed Aaouad
